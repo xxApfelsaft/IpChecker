@@ -3,8 +3,7 @@ services:
     build: .
     container_name: ipchecker
     restart: unless-stopped
-    ports:
-      - "25565:25565/tcp"
+    network_mode: host
     volumes:
       - ./server-icon.png:/app/server-icon.png:ro
     # command: ["-motd-ip-show", "-debug"]
