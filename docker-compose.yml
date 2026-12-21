@@ -1,0 +1,10 @@
+services:
+  ipchecker:
+    build: .
+    container_name: ipchecker
+    restart: unless-stopped
+    ports:
+      - "25565:25565/tcp"
+    # command: ["-motd-ip-show", "-debug"]
+    # volumes:
+    #   - ./server-icon.png:/app/server-icon.png:ro
